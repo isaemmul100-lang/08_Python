@@ -1,0 +1,12 @@
+[project]
+name = "ai-server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "isaemmul100-lang", email = "isaemmul100@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.168.4",
+]
